@@ -1,1 +1,1 @@
-Welcome to the test-repo wiki!
+Welcome to the openwrt wiki!
